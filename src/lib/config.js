@@ -29,7 +29,7 @@ export const site = {
 	testerGroupUrl: 'https://groups.google.com/g/tiptopclean-tester',
 	// Link opt-in penguji dari Play Console (tab Penguji), langkah 2.
 	// Kosongkan '' jika belum ada: website menampilkan "segera tersedia".
-	testerOptInUrl: '',
+	testerOptInUrl: 'https://play.google.com/apps/testing/com.estawira.tiptopclean',
 	testerEmailSubject: 'Daftar Penguji TipTop Clean',
 	testingDays: 14,
 
