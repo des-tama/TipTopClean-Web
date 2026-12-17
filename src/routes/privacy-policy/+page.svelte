@@ -95,12 +95,8 @@
 
 			<section id="id-7" class="card panel reveal warn" use:reveal>
 				<h2>7. Anak-anak</h2>
-				<p>Game dapat dimainkan semua umur. Kami tidak dengan sengaja mengumpulkan informasi pribadi dari anak-anak. Untuk anak atau pengguna yang usianya tidak diketahui:</p>
-				<ul>
-					<li>Iklan yang tampil non-personalisasi dan berasal dari penyedia bersertifikat Program Keluarga Google Play.</li>
-					<li>ID iklan Android dan pengenal perangkat sejenis tidak dikirimkan.</li>
-				</ul>
-				<p>Orang tua atau wali dapat menghubungi kami untuk meminta penghapusan data anak.</p>
+				<p>Game ditujukan untuk pengguna berusia <b>13 tahun ke atas</b> dan tidak ditujukan untuk anak di bawah 13 tahun. Kami tidak dengan sengaja mengumpulkan informasi pribadi dari anak di bawah 13 tahun.</p>
+				<p>Jika Anda orang tua atau wali dan mengetahui anak Anda memberikan informasi pribadi kepada kami, misalnya nama panggilan di Multiplayer, hubungi kami lewat email di bawah dan kami akan menghapusnya.</p>
 			</section>
 
 			<section id="id-8" class="card panel reveal" use:reveal>
@@ -189,12 +185,8 @@
 
 			<section id="en-7" class="card panel reveal warn" use:reveal>
 				<h2>7. Children</h2>
-				<p>The Game is suitable for all ages. We do not knowingly collect personal information from children. For children and users of unknown age:</p>
-				<ul>
-					<li>Ads are non-personalized and come from ad providers certified under the Google Play Families program.</li>
-					<li>The Android advertising ID and similar device identifiers are not transmitted.</li>
-				</ul>
-				<p>Parents or guardians can contact us to request deletion of a child's data.</p>
+				<p>The Game is intended for users aged <b>13 and older</b> and is not directed at children under 13. We do not knowingly collect personal information from children under 13.</p>
+				<p>If you are a parent or guardian and learn that your child has given us personal information, such as a Multiplayer nickname, contact us at the email below and we will delete it.</p>
 			</section>
 
 			<section id="en-8" class="card panel reveal" use:reveal>
