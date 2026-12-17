@@ -16,6 +16,7 @@ Semua data yang sering berubah ada di **satu file**: [`src/lib/config.js`](src/l
 | Link Google Play (tombol "Get it on Google Play") | `playStoreUrl` |
 | Teks tombol & teks kecil di bawahnya | `playButtonLabel`, `playButtonNote` |
 | Mode uji coba tertutup (lencana + ajakan jadi penguji) | `closedTesting` (`true`/`false`) |
+| Google Group penguji | `testerGroupEmail`, `testerGroupUrl` |
 | Link opt-in penguji dari Play Console | `testerOptInUrl` |
 | Tanggal berlaku kebijakan privasi | `privacyEffectiveDate` |
 | Screenshot galeri | `screenshots` (file di `static/screenshots/`) |

@@ -24,8 +24,11 @@ export const site = {
 	// Uji coba tertutup (closed testing)
 	// true = tampilkan lencana & ajakan jadi penguji. Ubah ke false setelah rilis produksi.
 	closedTesting: true,
-	// Link opt-in penguji dari Play Console (tab Penguji). Kosongkan '' jika belum ada:
-	// tombol akan membuka email pendaftaran.
+	// Google Group penguji. Penguji wajib bergabung ke grup ini dulu (langkah 1).
+	testerGroupEmail: 'tiptopclean-tester@googlegroups.com',
+	testerGroupUrl: 'https://groups.google.com/g/tiptopclean-tester',
+	// Link opt-in penguji dari Play Console (tab Penguji), langkah 2.
+	// Kosongkan '' jika belum ada: website menampilkan "segera tersedia".
 	testerOptInUrl: '',
 	testerEmailSubject: 'Daftar Penguji TipTop Clean',
 	testingDays: 14,

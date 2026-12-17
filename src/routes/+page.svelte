@@ -2,7 +2,7 @@
 	import SiteHeader from '$lib/SiteHeader.svelte';
 	import SiteFooter from '$lib/SiteFooter.svelte';
 	import PlayButton from '$lib/PlayButton.svelte';
-	import { site, testerUrl } from '$lib/config.js';
+	import { site } from '$lib/config.js';
 	import { reveal, scrollProgress } from '$lib/reveal.js';
 	import { base } from '$app/paths';
 
@@ -234,22 +234,32 @@
 			<div class="cta-copy">
 				{#if site.closedTesting}
 					<h2>Bantu selamatkan Bumi lebih dulu</h2>
-					<p>{site.gameName} sedang uji coba tertutup. Kirim email Gmail kamu, kami undang lewat Google Play. Tetap ikut selama {site.testingDays} hari ya!</p>
+					<p>{site.gameName} sedang uji coba tertutup. Ikuti dua langkah ini dengan akun Gmail yang sama, lalu tetap ikut selama {site.testingDays} hari ya!</p>
+					<ol class="join">
+						<li>
+							<span class="jn">1</span>
+							<div><b>Gabung grup penguji</b><small>Klik "Gabung ke grup" di halaman Google Groups.</small></div>
+							<a class="btn btn-warm" href={site.testerGroupUrl} target="_blank" rel="noopener">Gabung Grup</a>
+						</li>
+						<li>
+							<span class="jn">2</span>
+							<div><b>Jadi penguji di Google Play</b><small>Klik "Jadi penguji", lalu instal game dari Play Store.</small></div>
+							{#if site.testerOptInUrl}
+								<a class="btn btn-leaf" href={site.testerOptInUrl} target="_blank" rel="noopener">Jadi Penguji</a>
+							{:else}
+								<span class="soon">Segera tersedia</span>
+							{/if}
+						</li>
+					</ol>
+					<p class="small-note">Ada kendala? Email <a href="mailto:{site.contactEmail}">{site.contactEmail}</a></p>
 				{:else}
 					<h2>Siap menyelamatkan Bumi?</h2>
 					<p>Unduh {site.gameName} gratis di Google Play dan mulai bersihkan Bumi sekarang.</p>
 				{/if}
 			</div>
-			<div class="cta-actions">
-				{#if site.closedTesting}
-					<a class="btn btn-warm" href={testerUrl}>
-						<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg>
-						Daftar Jadi Penguji
-					</a>
-				{:else}
-					<PlayButton showNote={false} />
-				{/if}
-			</div>
+			{#if !site.closedTesting}
+				<div class="cta-actions"><PlayButton showNote={false} /></div>
+			{/if}
 		</div>
 	</section>
 </main>
@@ -367,8 +377,17 @@
 	.cta-ring { position: absolute; right: -60px; top: -60px; width: 260px; height: 260px; opacity: 0.25; }
 	.cta-copy { flex: 1 1 440px; min-width: 0; position: relative; }
 	.cta-copy h2 { margin: 0; font-size: clamp(32px, 4vw, 48px); }
-	.cta-copy p { margin: 18px 0 0; font-size: 19px; color: var(--soft); }
+	.cta-copy p { margin: 18px 0 0; font-size: 19px; color: var(--soft); max-width: 720px; }
 	.cta-actions { position: relative; }
+	.join { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-direction: column; gap: 14px; max-width: 760px; }
+	.join li { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; background: rgba(11, 22, 56, 0.55); border: 1px solid var(--line); border-radius: 22px; padding: 18px 20px; }
+	.join li div { flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; }
+	.join b { font-weight: 600; font-size: 20px; }
+	.join small { color: var(--soft); font-size: 15px; }
+	.jn { flex: none; width: 40px; height: 40px; border-radius: 50%; background: var(--warm); color: var(--warm-ink); font-weight: 700; display: flex; align-items: center; justify-content: center; }
+	.join li:nth-child(2) .jn { background: var(--leaf); color: var(--leaf-ink); }
+	.soon { padding: 12px 20px; border-radius: 999px; border: 1px dashed rgba(255, 255, 255, 0.35); color: var(--muted); font-weight: 500; }
+	.small-note { font-size: 15px !important; color: var(--muted) !important; }
 
 	@media (max-width: 640px) {
 		.hero { padding-top: 40px; }
