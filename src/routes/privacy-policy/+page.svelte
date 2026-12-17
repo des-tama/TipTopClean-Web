@@ -46,7 +46,8 @@
 
 			<section id="id-2" class="card panel reveal" use:reveal>
 				<h2>2. Main sendiri</h2>
-				<p>Mode main sendiri berjalan di perangkat dan bisa dimainkan tanpa internet. Pengaturan (suara, getar, bahasa, posisi tombol, nama panggilan, progres wilayah) disimpan hanya di perangkat Anda.</p>
+				<p>Mode main sendiri berjalan di perangkat dan bisa dimainkan tanpa internet. Pengaturan (suara, getar, bahasa, nama panggilan), progres wilayah, koin, serta koleksi teman dan telur disimpan hanya di perangkat Anda.</p>
+				<p>Jika Game tertutup karena galat, laporan teknisnya (versi aplikasi, model perangkat, dan detail galat) disimpan di perangkat dan ditampilkan kepada Anda. Laporan ini tidak dikirim otomatis; Anda bisa menyalin dan mengirimkannya kepada kami jika mau.</p>
 			</section>
 
 			<section id="id-3" class="card panel reveal" use:reveal>
@@ -72,11 +73,11 @@
 			</section>
 
 			<section id="id-5" class="card panel reveal" use:reveal>
-				<h2>5. Analitik (Google Analytics)</h2>
-				<p>Kami memakai Google Analytics untuk memahami cara Game dimainkan secara agregat, misalnya wilayah mana yang paling sering dimainkan. Google Analytics dapat mengumpulkan:</p>
+				<h2>5. Analitik (Google Analytics for Firebase)</h2>
+				<p>Kami memakai Google Analytics for Firebase untuk memahami cara Game dimainkan secara agregat, misalnya wilayah mana yang paling sering dimainkan. Google Analytics dapat mengumpulkan:</p>
 				<ul>
-					<li>Pengenal instans aplikasi</li>
-					<li>Peristiwa penggunaan, seperti layar yang dibuka dan sesi bermain</li>
+					<li>Pengenal instans aplikasi dan ID iklan Android</li>
+					<li>Peristiwa penggunaan, seperti layar yang dibuka, sesi bermain, dan wilayah yang dimainkan</li>
 					<li>Informasi perangkat umum (model, versi sistem operasi, bahasa)</li>
 					<li>Lokasi umum yang diperkirakan dari alamat IP</li>
 				</ul>
@@ -87,10 +88,12 @@
 				<h2>6. Izin perangkat</h2>
 				<ul>
 					<li><b>Lokasi perkiraan</b>: hanya untuk mencari room Terdekat. Boleh ditolak, Game tetap bisa dimainkan.</li>
-					<li><b>Kamera (scan QR)</b>: di Android memakai pemindai Google tanpa izin kamera; di iPhone meminta izin kamera. Gambar tidak disimpan atau dikirim.</li>
+					<li><b>Kamera (Mode AR)</b>: hanya dipakai saat Anda membuka Mode AR, untuk menampilkan objek 3D di sekitar Anda. Gambar kamera diproses di perangkat dan tidak dikirim ke kami. Foto AR hanya dibuat saat Anda menekan tombol foto, dan hanya dibagikan jika Anda memilihnya.</li>
+					<li><b>Scan QR</b>: di Android memakai pemindai Google tanpa izin kamera; di iPhone memakai kamera. Gambar tidak disimpan atau dikirim.</li>
 					<li><b>Getar</b>: untuk efek getar saat bermain.</li>
 					<li><b>Bagikan</b>: kartu hasil dibuat di perangkat dan hanya dibagikan jika Anda memilihnya.</li>
 				</ul>
+				<p>Mode AR di Android berjalan di Google Play Services for AR (ARCore), yang disediakan oleh Google dan diatur oleh <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a>. Di iPhone, Mode AR memakai ARKit dari Apple. Game juga dapat menampilkan permintaan ulasan Google Play; ulasan yang Anda tulis dikirim langsung ke Google.</p>
 			</section>
 
 			<section id="id-7" class="card panel reveal warn" use:reveal>
@@ -136,7 +139,8 @@
 
 			<section id="en-2" class="card panel reveal" use:reveal>
 				<h2>2. Single player</h2>
-				<p>Single player runs on your device and works without internet. Settings (sound, vibration, language, button side, nickname, region progress) are stored only on your device.</p>
+				<p>Single player runs on your device and works without internet. Settings (sound, vibration, language, nickname), region progress, coins, and your collection of companions and eggs are stored only on your device.</p>
+				<p>If the Game closes because of an error, a technical report (app version, device model, and error details) is stored on your device and shown to you. It is not sent automatically; you can copy it and send it to us if you wish.</p>
 			</section>
 
 			<section id="en-3" class="card panel reveal" use:reveal>
@@ -162,11 +166,11 @@
 			</section>
 
 			<section id="en-5" class="card panel reveal" use:reveal>
-				<h2>5. Analytics (Google Analytics)</h2>
-				<p>We use Google Analytics to understand how the Game is played in aggregate, for example which regions are played most. Google Analytics may collect:</p>
+				<h2>5. Analytics (Google Analytics for Firebase)</h2>
+				<p>We use Google Analytics for Firebase to understand how the Game is played in aggregate, for example which regions are played most. Google Analytics may collect:</p>
 				<ul>
-					<li>An app-instance identifier</li>
-					<li>Usage events, such as screens viewed and play sessions</li>
+					<li>An app-instance identifier and the Android advertising ID</li>
+					<li>Usage events, such as screens viewed, play sessions, and regions played</li>
 					<li>General device information (model, OS version, language)</li>
 					<li>General location estimated from the IP address</li>
 				</ul>
@@ -177,10 +181,12 @@
 				<h2>6. Device permissions</h2>
 				<ul>
 					<li><b>Approximate location</b>: only to find Nearby rooms. You can decline and still play.</li>
-					<li><b>Camera (QR scan)</b>: on Android, Google's scanner is used without camera permission; on iPhone, camera permission is requested. Images are not stored or sent.</li>
+					<li><b>Camera (AR Mode)</b>: used only when you open AR Mode, to show 3D objects around you. Camera images are processed on your device and are not sent to us. AR photos are created only when you tap the photo button, and shared only if you choose to.</li>
+					<li><b>QR scan</b>: on Android, Google's scanner is used without camera permission; on iPhone, the camera is used. Images are not stored or sent.</li>
 					<li><b>Vibration</b>: for haptic feedback while playing.</li>
 					<li><b>Share</b>: result cards are created on your device and shared only if you choose to.</li>
 				</ul>
+				<p>AR Mode on Android runs on Google Play Services for AR (ARCore), which is provided by Google and governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. On iPhone, AR Mode uses Apple's ARKit. The Game may also show a Google Play review prompt; any review you write is sent directly to Google.</p>
 			</section>
 
 			<section id="en-7" class="card panel reveal warn" use:reveal>
